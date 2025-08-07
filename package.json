@@ -1,0 +1,10 @@
+{
+  "name": "monorepo-project",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter backend start\" \"pnpm --filter frontend dev\""
+  }
+}
