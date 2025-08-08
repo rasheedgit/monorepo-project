@@ -29,7 +29,7 @@ export default function App() {
 
   return (
     <div style={{ ...styles.container, background: darkMode ? "var(--bg-dark)" : "var(--bg-light)", color: darkMode ? "var(--text-dark)" : "var(--text-light)" }}>
-      <h1 style={styles.title}>📝 Task Manager</h1>
+      <h1 style={styles.title}>Task Manager</h1>
 
       {/* Dark mode toggle */}
       <button
