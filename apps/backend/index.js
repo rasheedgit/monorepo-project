@@ -8,8 +8,8 @@ const PORT = process.env.PORT || 3000;
 
 // Allowed origins for CORS
 const allowedOrigins = [
-  "http://localhost:5173", // Local frontend (Vite default)
-  "https://monorepo-project-frontend-one.vercel.app/", // Deployed frontend URL
+  "http://localhost:5173",
+  "https://monorepo-project-frontend-one.vercel.app",
 ];
 
 app.use(
